@@ -62,7 +62,7 @@ export const chatRequestSchema = z.object({
   messages: z.array(messageSchema).min(1).max(50),
   temperature: z.number().min(0).max(2).default(0.1),
   maxTokens: z.number().int().min(1).max(8192).optional(),
-  outputSchema: z.record(z.any()).optional(), // JSON Schema for structured output
+  outputSchema: z.record(z.string(), z.any()).optional(), // JSON Schema for structured output
 })
 
 export type ChatRequest = z.infer<typeof chatRequestSchema>

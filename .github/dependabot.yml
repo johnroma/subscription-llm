@@ -1,0 +1,8 @@
+# Daily npm-check-updates owns npm version updates; security PRs are separate.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
