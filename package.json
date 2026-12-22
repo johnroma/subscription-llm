@@ -1,6 +1,6 @@
 {
   "name": "subscription-llm",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Local HTTP service for Codex subscription-based chat/vision with structured output",
   "type": "module",
   "scripts": {
@@ -11,7 +11,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "hono": "^5.0.3",
+    "hono": "^5.0.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
