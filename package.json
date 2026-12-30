@@ -1,6 +1,6 @@
 {
   "name": "subscription-llm",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Local HTTP service for Codex subscription-based chat/vision with structured output",
   "type": "module",
   "scripts": {
@@ -17,7 +17,7 @@
   "devDependencies": {
     "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "^7.1.2"
   },
   "engines": {
